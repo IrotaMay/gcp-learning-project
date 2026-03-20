@@ -1,0 +1,224 @@
+# =============================================================================
+# SECRETS & CREDENTIALS — 絶対にコミットしない
+# =============================================================================
+
+# Google 認証キー（あらゆる命名パターンを網羅）
+*.json
+!package.json
+!package-lock.json
+!tsconfig*.json
+!next.config*.json
+*-key.json
+*_key.json
+*-credentials.json
+*_credentials.json
+*-service-account.json
+*_service_account.json
+service-account*.json
+service_account*.json
+gcp-key*.json
+gcp_key*.json
+keyfile*.json
+key_file*.json
+application_default_credentials.json
+adc.json
+
+# gcloud ローカル認証ディレクトリ（マウント用途のみ。絶対にコミットしない）
+.config/gcloud/
+gcloud-config/
+
+# 環境変数ファイル
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.env
+
+# その他のシークレット
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.crt
+secrets/
+secret/
+credentials/
+
+# =============================================================================
+# PYTHON
+# =============================================================================
+
+# バイトコード・キャッシュ
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+
+# 仮想環境
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ビルド・配布
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+MANIFEST
+
+# テスト・カバレッジ
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+coverage/
+htmlcov/
+.tox/
+nosetests.xml
+
+# 型チェック・リント
+.mypy_cache/
+.dmypy.json
+.pyright/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# =============================================================================
+# NODE / NEXT.JS
+# =============================================================================
+
+node_modules/
+.next/
+.nuxt/
+out/
+dist/
+
+# ビルドキャッシュ
+.cache/
+.parcel-cache/
+.turbo/
+.swc/
+
+# ログ
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# ランタイム
+.node_repl_history
+
+# =============================================================================
+# DOCKER
+# =============================================================================
+
+# Docker オーバーライド（ローカル設定を上書きするファイル）
+docker-compose.override.yml
+docker-compose.local.yml
+docker-compose.*.local.yml
+
+# =============================================================================
+# TERRAFORM
+# =============================================================================
+
+# ステートファイル（シークレットが含まれる可能性あり）
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# プランファイル（シークレットが含まれる可能性あり）
+*.tfplan
+*.plan
+
+# 依存モジュールキャッシュ
+.terraform/
+.terraform.lock.hcl
+
+# 変数ファイル（シークレットが含まれることが多い）
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+!*.tfvars.json.example
+
+# Terragrunt
+.terragrunt-cache/
+
+# =============================================================================
+# OS / エディタ
+# =============================================================================
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# VS Code（個人設定は除外、推奨設定は含めてもよい）
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+.vscode/*.code-workspace
+
+# JetBrains IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim / Emacs
+*.swp
+*.swo
+*.swn
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+Session.vim
+.netrwhist
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# =============================================================================
+# ログ・一時ファイル
+# =============================================================================
+
+*.log
+logs/
+tmp/
+temp/
+.tmp/
+
+# =============================================================================
+# GCP / クラウド固有
+# =============================================================================
+
+# Cloud Functions デプロイ成果物
+.gcloudignore
+
+# Cloud Run / App Engine
+app.yaml.local
+
+# BigQuery 出力（ローカルに書き出した場合）
+*.bq
+bq_results/
+query_results/
