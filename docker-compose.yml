@@ -7,7 +7,7 @@ services:
       - ./backend/.env
     volumes:
       # ADC 認証情報をコンテナに渡す（ローカル開発用）
-      - ${HOME}/.config/gcloud:/root/.config/gcloud:ro
+      - /home/nakajima/.config/gcloud:/root/.config/gcloud:ro
     environment:
       - GOOGLE_APPLICATION_CREDENTIALS=/root/.config/gcloud/application_default_credentials.json
 
